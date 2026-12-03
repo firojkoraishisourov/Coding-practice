@@ -1,0 +1,156 @@
+
+/* ==============================
+   Global Styling
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f3f4f6;
+    color: #1f2937;
+}
+
+/* ==============================
+   Main Container
+============================== */
+
+main {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* ==============================
+   Header
+============================== */
+
+h1 {
+    text-align: center;
+    color: #2563eb;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+h2 {
+    font-size: 23px;
+    margin-bottom: 20px;
+    color: #111827;
+}
+
+h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+/* ==============================
+   Counter Section
+============================== */
+
+main > div:first-of-type {
+    background: #eff6ff;
+    padding: 22px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+button {
+    border: none;
+    padding: 10px 18px;
+    margin: 12px 8px 12px 0;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+/* ==============================
+   Course List
+============================== */
+
+input {
+    width: 65%;
+    padding: 11px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.2s;
+}
+
+input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* ==============================
+   Course Cards
+============================== */
+
+main > div:last-child > div {
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    padding: 18px;
+    margin-top: 14px;
+    border-radius: 10px;
+    transition: 0.2s ease;
+}
+
+main > div:last-child > div:hover {
+    border-color: #2563eb;
+    transform: translateY(-3px);
+}
+
+main p {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+/* Popular Course Label */
+
+main p:last-child {
+    margin-top: 8px;
+}
+
+/* ==============================
+   Responsive Design
+============================== */
+
+@media (max-width: 600px) {
+    main {
+        margin: 20px 12px;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    input {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    button {
+        padding: 9px 13px;
+    }
+}
